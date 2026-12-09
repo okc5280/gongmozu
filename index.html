@@ -101,6 +101,47 @@ tr.done.rf td{background:#f3f7ff}tr.done.rf td:not(.cb){color:#6b7385}
 @container ipo-funds (max-width:700px){.funds-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.funds-summary{padding:16px}.funds-total{font-size:29px}.funds-total span{font-size:15px;display:inline-block;white-space:nowrap}}
 @container ipo-hold (max-width:520px){#holdtbl .funds-editor-row{display:block}#holdtbl .funds-editor-row td{display:block}#holdtbl td:nth-child(7){grid-column:1/-1}.funds-inputs label{min-width:100%}.funds-metrics strong{font-size:17px}}
 html.gmz-embedded,html.gmz-embedded body{overflow-y:hidden}
+
+/* ipo-cal-v2: 2026-12-09 청약 기간 묶음 달력 + 옆 날짜별 종목 정보 */
+#cal{container-type:inline-size;container-name:ipocal;margin-top:4px}
+.ipl{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:14px;align-items:start}
+.icm{border:1px solid #e3e7f0;border-radius:12px;overflow:hidden;background:#fff}
+.ich{display:flex;align-items:center;justify-content:center;gap:16px;padding:14px 12px;position:relative;border-bottom:1px solid #eef0f5}
+.ich b{font-size:26px;font-weight:800;letter-spacing:-.5px;min-width:118px;text-align:center;color:#1f2937}
+.icb{width:32px;height:32px;border:1px solid #d6dbe6;border-radius:6px;background:#f6f7fa;cursor:pointer;font-size:15px;color:#374151;font-family:inherit}.icb:hover{background:#eceff5}.icb:disabled{opacity:.35;cursor:default}
+.icl{position:absolute;right:14px;font-size:12px;color:#4b5563;display:flex;align-items:center}.icl i{display:inline-block;width:18px;height:8px;border-radius:4px;margin:0 4px 0 9px}
+.icd{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-bottom:1px solid #eef0f5;background:#fbfcfe}
+.icd div{text-align:center;font-size:13px;font-weight:600;padding:8px 0;color:#4b5563}.icd .sun{color:#d33}.icd .sat{color:#2f6fd6}
+.icw{position:relative;min-height:112px;border-bottom:1px solid #eef0f5}.icw:last-child{border-bottom:0}
+.icbg{position:absolute;inset:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.icc{border-right:1px solid #eef0f5;cursor:pointer}.icc:last-child{border-right:0}.icc:hover{background:#f6f8fc}
+.icc.sun{background:#fff7f8}.icc.sat{background:#f5f8fe}.icc.ot{background:#f7f7f9}.icc.sel{box-shadow:inset 0 0 0 2px #111827}
+.icfg{position:relative;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));row-gap:3px;padding-bottom:8px;pointer-events:none}
+.icnum{padding:6px 9px 2px;font-size:13px;font-weight:700;color:#1f2937;min-height:28px}.icnum.sun{color:#d33}.icnum.sat{color:#2f6fd6}.icnum.ot{color:#c3c8d2}
+.icnum .tdy{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:22px;border-radius:11px;background:#111827;color:#fff;padding:0 5px;margin:-2px 0 0 -4px}
+.ibar{pointer-events:auto;cursor:pointer;margin:0 4px;height:22px;display:flex;align-items:center;gap:4px;padding:0 8px;border-radius:6px;background:var(--bg);border:1px solid var(--bd);color:var(--fg);font-size:12px;white-space:nowrap;overflow:hidden;min-width:0}
+.ibar.cl{border-top-left-radius:0;border-bottom-left-radius:0;margin-left:0;border-left:0}.ibar.cr{border-top-right-radius:0;border-bottom-right-radius:0;margin-right:0;border-right:0}
+.ibar b{font-weight:800;overflow:hidden;text-overflow:ellipsis;min-width:0;flex-shrink:1}.ibar small{font-size:11px;opacity:.85;flex-shrink:0}.ibar .scx{font-size:10px;min-width:20px;padding:0 3px}
+.ibar:hover{border-color:var(--fg)}.ibar.dn_{box-shadow:inset 3px 0 0 #16a34a}.ibar.on{border-color:var(--fg);box-shadow:0 0 0 1px var(--fg)}.ibar.dn_.on{box-shadow:inset 3px 0 0 #16a34a,0 0 0 1px var(--fg)}
+.ibar.wdn{background:#f1f2f5;border-color:#d5d8df;color:#8a92a5}.ibar.wdn b{text-decoration:line-through}.ibar .ipo-withdrawn{flex-shrink:0}
+.ich1{pointer-events:auto;padding:1px 5px 0;min-width:0}
+.ich1 .tr{display:flex;gap:4px;align-items:flex-start;margin-bottom:2px;font-size:11.5px;line-height:1.35;border-radius:5px;padding:1px 2px}
+.ich1 .tg{flex-shrink:0;font-size:10px;font-weight:800;border-radius:4px;padding:1px 4px;color:#fff;margin-top:1px}.ich1 .tr.ref .tg{background:#16a34a}.ich1 .tr.lst .tg{background:#d98a00}
+.ich1 .ls{display:flex;flex-wrap:wrap;gap:1px 5px;min-width:0}.ich1 .ci{white-space:nowrap;font-weight:700;cursor:pointer;border-radius:4px;padding:0 1px;overflow:hidden;text-overflow:ellipsis;max-width:100%}.ich1 .ci:hover{background:#111827;color:#fff}.ich1 .ci.dn_{color:#16a34a}.ich1 .ci.est{outline:1px dashed #d98a00;outline-offset:1px}
+.icp{border:1px solid #e3e7f0;border-radius:12px;background:#fff;overflow:hidden}
+.icp h4{margin:0;padding:16px 18px;font-size:17px;font-weight:800;border-bottom:1px solid #eef0f5;color:#1f2937}.icp h4 span{font-size:12px;color:#8a92a5;font-weight:500;margin-left:6px}
+.ipc{padding:14px 18px;border-bottom:1px solid #eef0f5}.ipc:last-child{border-bottom:0}
+.iph{display:flex;align-items:center;gap:7px;margin-bottom:9px;flex-wrap:wrap}.iph i{width:10px;height:10px;border-radius:3px;display:inline-block;flex-shrink:0}.iph b{font-size:16px;font-weight:800}.iph .dnk{color:#16a34a;font-size:12px;font-weight:800}
+.ist{font-size:11px;font-weight:800;border-radius:10px;padding:2px 8px;background:#111827;color:#fff;white-space:nowrap}.ist.pre{background:#2563eb}.ist.end{background:#9aa1ab}
+.ipc dl{display:grid;grid-template-columns:72px minmax(0,1fr);gap:5px 10px;margin:0;font-size:13px}.ipc dt{color:#4b5563}.ipc dd{margin:0;color:#111827;line-height:1.45;overflow-wrap:anywhere}.ipc dd .mu{color:#8a92a5}.ipc dd .up{color:#e0262d}.ipc dd .dn{color:#2563eb}
+.ipa{display:flex;gap:6px;align-items:center;margin-top:11px;flex-wrap:wrap}
+.ipb{font:inherit;font-size:12px;font-weight:700;border:1px solid #d6dbe6;background:#fff;border-radius:7px;padding:4px 11px;cursor:pointer;color:#4b5563}.ipb:hover{background:#f3f5f9}.ipb.in.on{background:#16a34a;border-color:#16a34a;color:#fff}.ipb.no.on{background:#6b7385;border-color:#6b7385;color:#fff}
+.ipa a{margin-left:auto;font-size:12px;color:#2563eb;text-decoration:none}.ipa a:hover{text-decoration:underline}
+.ipx{padding:12px 18px;border-bottom:1px solid #eef0f5;font-size:13px}.ipx:last-child{border-bottom:0}.ipx h5{margin:0 0 6px;font-size:13px;display:flex;align-items:center;gap:6px}.ipx h5 .tg{font-size:10px;font-weight:800;border-radius:4px;padding:1px 5px;color:#fff}.ipx h5 .tg.lst{background:#d98a00}.ipx h5 .tg.ref{background:#16a34a}
+.ipx .rw{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:3px 0;color:#374151}.ipx .rw b{color:#111827}.ipx .rw .mu{color:#8a92a5;font-size:12px}.ipx .rw .ok{color:#2563eb;font-weight:700;font-size:12px}
+.ipe{padding:28px 18px;color:#8a92a5;font-size:13px;text-align:center;line-height:1.6}
+@container ipocal (max-width:940px){.ipl{grid-template-columns:minmax(0,1fr)}}
+@container ipocal (max-width:640px){.ich b{font-size:20px;min-width:90px}.icl{display:none}.ibar{font-size:10.5px;padding:0 4px;height:20px;margin:0 2px}.ibar small{display:none}.ibar .scx{display:none}.icnum{padding:4px 5px 1px;font-size:11.5px}.ich1{padding:0 2px}.ich1 .tr{font-size:10px}.ich1 .tg{font-size:9px}.icw{min-height:84px}.ipc,.ipx{padding:12px 14px}}
 </style><style id="ipo-withdrawal-style">
 .ipo-withdrawn{display:inline-block;margin-left:5px;padding:1px 6px;border:1px solid #fecaca;border-radius:5px;background:#fef2f2;color:#b91c1c!important;font-size:11px;font-weight:800;line-height:1.6;text-decoration:none!important;white-space:nowrap;vertical-align:middle}
 a.ipo-withdrawn:hover,a.ipo-withdrawn:focus-visible{background:#fee2e2;outline:2px solid #b91c1c;outline-offset:1px}.ci .ipo-withdrawn{margin-left:3px;padding:0 3px;font-size:10px}.nxt .ipo-withdrawn{display:block;width:max-content;margin:3px 0 0}
@@ -112,7 +153,7 @@ a.ipo-withdrawn:hover,a.ipo-withdrawn:focus-visible{background:#fee2e2;outline:2
 <div class="ctrl" style="margin-top:10px"><label><input type="checkbox" id="fSub" checked> 청약</label><label><input type="checkbox" id="fRef" checked> 환불</label><label><input type="checkbox" id="fLst" checked> 상장</label>
 <label><input type="checkbox" id="fSpac"> 스팩 포함</label><label>증권사 <select id="fBrk"></select></label><label>매력지수 <select id="fSc"><option value="0">전체</option><option value="50">50점 이상</option><option value="65">65점 이상</option><option value="80">80점 이상</option></select></label>
 <span class="lg"><i style="background:#fde8e8"></i>청약<i style="background:#e3f6e8"></i>환불<i style="background:#fff3d6"></i>상장<i style="background:#fff;outline:1px dashed #d98a00"></i>추정값</span></div>
-<div class="grid" id="cal"></div></div>
+<div id="cal"></div></div>
 <div class="card" style="margin-top:14px"><h3 id="tt"></h3><div class="tw"><table id="tbl"></table></div></div>
 <div style="margin-top:14px"><div class="row2"><div class="card"><h3>월별 청약 건수 (막대를 누르면 해당 월로 이동)</h3><div class="bars" id="bars"></div><div class="lg" style="font-size:11px;margin-top:6px"><i style="background:#3b6ef5"></i>일반 공모<i style="background:#b9c6f5"></i>스팩</div></div>
 <div class="card"><h3>증권사별 청약 건수 TOP 10 (누르면 필터)</h3><div id="brk"></div></div></div>
@@ -263,18 +304,54 @@ function charts(){const v=vis();const c=Array.from({length:13},()=>[0,0]);v.forE
  $("brk").innerHTML=t.map(([k,n])=>'<div class="hb '+(k===BK?"sel":"")+'" onclick="setB(\''+k+'\')"><span class="nm">'+k+'</span><span class="tr"><div class="fl" style="width:'+n/m2*100+'%"></div></span><span class="c">'+n+'</span></div>').join("");
  const all=[...new Set(D.flatMap(r=>r.k))].sort();$("fBrk").innerHTML=["전체",...all].map(k=>'<option '+(k===BK?"selected":"")+'>'+k+'</option>').join("")}
 function tabs(){const v=vis();$("tabs").innerHTML=Array.from({length:12},(_,i)=>{const n=v.filter(r=>+r.s[0].slice(5,7)===i+1).length;return '<div class="tab '+(i+1===M?"on":"")+'" onclick="go('+(i+1)+')">'+(i+1)+'월<small>'+n+'</small></div>'}).join("")+'<div class="tab '+(M===0?"on":"")+'" onclick="go(0)">연간 전체 표</div>'}
-function cal(){const mm=String(M||CM).padStart(2,"0"),pre="2026-"+mm;const ev={};
- const add=(d,k,r,e)=>{if(d&&d.startsWith(pre))(ev[d]=ev[d]||[]).push({k,r,e})};
- vis().filter(r=>!SKIP.has(r.n)).forEach(r=>{
-  if($("fSub").checked)days(r.s[0],r.s[1]).forEach(d=>add(d,"sub",r,0));
-  if($("fRef").checked&&!isWithdrawn(r))add(r.r,"ref",r,r.re);
-  if($("fLst").checked&&r.l&&!isWithdrawn(r))add(r.l,"lst",r,0)});
- const first=new Date(pre+"-01T00:00:00Z").getUTCDay(),n=new Date(Date.UTC(2026,(M||CM),0)).getUTCDate();
- const TG={sub:"청약",lst:"상장",ref:"환불"},sx=r=>'<span class="scx '+(r.sp?"sna":scCls(r.sc))+'">'+(r.sp?"-":r.sc==null?"대기":r.sc)+'</span>';
- let h=["일","월","화","수","목","금","토"].map(x=>'<div class="dow">'+x+'</div>').join("");
- for(let i=0;i<first;i++)h+='<div></div>';
- for(let d=1;d<=n;d++){const ds=pre+"-"+String(d).padStart(2,"0"),w=new Date(ds+"T00:00:00Z").getUTCDay(),L=ev[ds]||[];
-  h+='<div class="cell '+(w==0?"sun ":w==6?"sat ":"")+(w%6==0?"wk ":"")+(ds===TODAY?"today":"")+'"><div class="d">'+d+'</div>'+["sub","lst","ref"].map(k=>{const l=L.filter(e=>e.k===k);return l.length?'<div class="tr '+k+'"><span class="tg">'+TG[k]+'</span><div class="ls">'+l.map(e=>'<span class="ci'+(DONE.has(e.r.n)?" dn_":"")+(e.e?" est":"")+'" data-i="'+D.indexOf(e.r)+'">'+(k==="sub"?sx(e.r):"")+(DONE.has(e.r.n)?"✓":"")+e.r.n+(k==="sub"?withdrawalBadge(e.r):"")+'</span>').join("")+'</div></div>':""}).join("")+'</div>'}
+let CSEL="";const IPOB={};
+const CPAL=[["#fde4d3","#f1b48d","#9a4a12"],["#ece3fb","#cbb6f0","#6b3fb3"],["#fff1c2","#e9cf78","#7a5800"],["#d9f0f3","#9fd3da","#1d6b75"],["#fde0e4","#f0a6b2","#a3263b"],["#e3e8f0","#b9c3d3","#3c4a61"],["#dde8fd","#a9c2f5","#2a55b8"],["#dcf3e1","#a6dcb3","#23733a"]];
+const CWD=["일","월","화","수","목","금","토"],cymd=d=>d.toISOString().slice(0,10),cwon=n=>Number(n).toLocaleString("ko-KR");
+const ckd=s=>{const x=new Date(s+"T00:00:00Z");return (x.getUTCMonth()+1)+"월 "+x.getUTCDate()+"일 ("+CWD[x.getUTCDay()]+")"};
+const cpal=r=>CPAL[D.indexOf(r)%CPAL.length];
+function cBand(r){const b=IPOB[r.cd];return b&&b[0]&&b[1]?b:null}
+function cPrice(r){const b=cBand(r);return r.pf?cwon(r.p):b?cwon(b[0])+"~"+cwon(b[1]):cwon(r.p)}
+function cSt(r){if(TODAY<r.s[0])return ["pre","청약 예정 D-"+Math.round((new Date(r.s[0])-new Date(TODAY))/864e5)];if(TODAY<=r.s[1])return ["","청약 중"];if(r.l&&TODAY>=r.l)return ["end","상장 완료"];return ["end","청약 마감"]}
+function calMv(d){const m=Math.min(12,Math.max(1,(M||CM)+d));if(m!==(M||CM)){M=m;CSEL="";draw()}}
+function calPanel(ds,list){const S=$("fSub").checked?list.filter(r=>r.s[0]<=ds&&r.s[1]>=ds).sort((a,b)=>(isWithdrawn(a)?1:0)-(isWithdrawn(b)?1:0)||a.s[0].localeCompare(b.s[0])||D.indexOf(a)-D.indexOf(b)):[];
+ const Ls=$("fLst").checked?list.filter(r=>r.l===ds&&!isWithdrawn(r)):[],Rs=$("fRef").checked?list.filter(r=>r.r===ds&&!isWithdrawn(r)):[];
+ let h='<h4>'+ckd(ds)+' 공모주 '+(S.length&&!Ls.length&&!Rs.length?'청약':'일정')+(S.length?'<span>청약 '+S.length+'종목</span>':'')+'</h4>';
+ if(!S.length&&!Ls.length&&!Rs.length)return h+'<div class="ipe">이 날은 청약·환불·상장 일정이 없어요.<br>달력에서 다른 날짜나 종목 막대를 눌러 보세요.</div>';
+ h+=S.map(r=>{const c=cpal(r),i=D.indexOf(r),st=cSt(r),b=cBand(r),kq=r.kq&&r.kq.length?r.kq:[[r.k[0],r.q]],lsd=r.l&&r.l<=TODAY;
+  return '<div class="ipc"><div class="iph"><i style="background:'+c[2]+'"></i><b>'+r.n+'</b>'+(isWithdrawn(r)?withdrawalBadge(r):'<span class="ist '+st[0]+'">'+st[1]+'</span>')+badge(r)+(r.sp?'<span class="tag">스팩</span>':'')+(DONE.has(r.n)?'<span class="dnk">✓ 참여</span>':'')+'</div><dl>'+
+  '<dt>청약</dt><dd>'+ckd(r.s[0])+' ~ '+ckd(r.s[1])+'</dd>'+
+  '<dt>공모가</dt><dd>'+(r.pf?cwon(r.p)+'원 (확정)'+(b?' <span class="mu">· 희망 '+cwon(b[0])+'~'+cwon(b[1])+'원</span>':''):'미정 · '+(b?'희망 '+cwon(b[0])+'~'+cwon(b[1])+'원':'희망 상단 '+cwon(r.p)+'원'))+'</dd>'+
+  '<dt>매력지수</dt><dd>'+(r.sp?'<span class="mu">스팩 (점수 없음)</span>':r.sc==null?'<span class="mu">수요예측 후 공개</span>':r.sc+'점 <span class="mu">(160)</span>')+'</dd>'+
+  '<dt>주관사</dt><dd>'+r.k.join(" · ")+'</dd>'+
+  '<dt>최소 청약</dt><dd>'+kq.map(x=>x[0]+' <b>'+x[1]+'주</b> <span class="mu">· 증거금</span> <b>'+man(r.p*x[1]/2)+'</b>').join('<br>')+'</dd>'+
+  '<dt>환불</dt><dd>'+(isWithdrawn(r)?'<span class="mu">공모 철회</span>':ckd(r.r)+(r.re?' <span class="mu">(추정)</span>':'')+(REF.has(r.n)?' <span class="dnk" style="color:#2563eb;font-weight:700">✓ 받음</span>':''))+'</dd>'+
+  '<dt>상장</dt><dd>'+(isWithdrawn(r)?'<span class="mu">-</span>':r.l?ckd(r.l):'<span class="mu">미정</span>')+'</dd>'+
+  (lsd&&!isWithdrawn(r)&&(r.o!=null||r.c!=null)?'<dt>상장 성과</dt><dd>시초가 <span class="'+(r.o>=0?'up':'dn')+'">'+(r.o>0?'+':'')+r.o+'%</span> · 종가 <span class="'+(r.c>=0?'up':'dn')+'">'+(r.c>0?'+':'')+r.c+'%</span> <span class="mu">(공모가 대비)</span></dd>':'')+
+  (r.d?'<dt>사업내용</dt><dd>'+r.d+'</dd>':'')+'</dl>'+
+  '<div class="ipa"><button type="button" class="ipb in'+(DONE.has(r.n)&&!ENDED.has(r.n)?' on':'')+'" onclick="setSt('+i+',\'in\')">참여</button><button type="button" class="ipb no'+(SKIP.has(r.n)?' on':'')+'" onclick="setSt('+i+',\'no\')" title="달력에서 숨김">비참여</button>'+(r.cd?'<a target="_blank" rel="noopener" href="https://metalogos.ai/160ipo/stock/'+r.cd+'">160에서 보기 ›</a>':'')+'</div></div>'}).join("");
+ if(Ls.length)h+='<div class="ipx"><h5><span class="tg lst">상장</span>'+Ls.length+'종목</h5>'+Ls.map(r=>{const lsd=r.l<=TODAY;return '<div class="rw"><b>'+(DONE.has(r.n)?'✓':'')+r.n+'</b>'+badge(r)+'<span class="mu">공모가 '+cwon(r.p)+'원</span>'+(lsd&&(r.o!=null||r.c!=null)?'<span class="mu">· 시초 <span class="'+(r.o>=0?'up':'dn')+'">'+(r.o>0?'+':'')+r.o+'%</span> · 종가 <span class="'+(r.c>=0?'up':'dn')+'">'+(r.c>0?'+':'')+r.c+'%</span></span>':'')+'</div>'}).join("")+'</div>';
+ if(Rs.length)h+='<div class="ipx"><h5><span class="tg ref">환불</span>'+Rs.length+'종목</h5>'+Rs.map(r=>'<div class="rw"><b>'+(DONE.has(r.n)?'✓':'')+r.n+'</b>'+(r.re?'<span class="mu">(추정일)</span>':'')+(REF.has(r.n)?'<span class="ok">✓ 받음</span>':DONE.has(r.n)?'<span class="mu">환불 대기</span>':'')+'</div>').join("")+'</div>';
+ return h}
+function cal(){const mo=M||CM,mm=P2(mo),pre="2026-"+mm;const list=vis().filter(r=>!SKIP.has(r.n));
+ const first=new Date(Date.UTC(2026,mo-1,1)),n=new Date(Date.UTC(2026,mo,0)).getUTCDate(),last=new Date(Date.UTC(2026,mo-1,n));
+ const start=new Date(first.getTime()-first.getUTCDay()*864e5),wks=Math.round(((last.getTime()+(6-last.getUTCDay())*864e5)-start.getTime())/864e5+1)/7;
+ const subs=$("fSub").checked?list:[];
+ if(!CSEL||!CSEL.startsWith(pre)){const ff=subs.filter(r=>r.s[1]>=pre+"-01"&&r.s[0]<=pre+"-31").map(r=>r.s[0]<pre+"-01"?pre+"-01":r.s[0]).sort()[0];CSEL=TODAY.startsWith(pre)?TODAY:(ff||pre+"-01")}
+ const one={},add=(d,k,r,e)=>{if(d)(one[d]=one[d]||[]).push({k,r,e})};
+ list.forEach(r=>{if($("fRef").checked&&!isWithdrawn(r))add(r.r,"ref",r,r.re);if($("fLst").checked&&r.l&&!isWithdrawn(r))add(r.l,"lst",r,0)});
+ const TG={lst:"상장",ref:"환불"},sx=r=>'<span class="scx '+(r.sp?"sna":scCls(r.sc))+'">'+(r.sp?"-":r.sc==null?"대기":r.sc)+'</span>';
+ let h='<div class="ipl"><div class="icm"><div class="ich"><button type="button" class="icb" onclick="calMv(-1)" aria-label="이전 달"'+(mo<=1?' disabled':'')+'>‹</button><b>2026.'+mm+'</b><button type="button" class="icb" onclick="calMv(1)" aria-label="다음 달"'+(mo>=12?' disabled':'')+'>›</button><span class="icl"><i style="background:#a9c2f5"></i>청약 기간<i style="background:#d98a00;width:10px"></i>상장<i style="background:#16a34a;width:10px"></i>환불</span></div>';
+ h+='<div class="icd">'+CWD.map((x,i)=>'<div class="'+(i==0?"sun":i==6?"sat":"")+'">'+x+'</div>').join("")+'</div>';
+ for(let w=0;w<wks;w++){const A=[...Array(7)].map((_,i)=>cymd(new Date(start.getTime()+(w*7+i)*864e5))),a0=A[0],a6=A[6];
+  const seg=subs.filter(r=>r.s[0]<=a6&&r.s[1]>=a0).map(r=>({r,a:r.s[0]<a0?0:A.indexOf(r.s[0]),b:r.s[1]>a6?6:A.indexOf(r.s[1]),cl:r.s[0]<a0,cr:r.s[1]>a6})).sort((x,y)=>x.a-y.a||(y.b-y.a)-(x.b-x.a)||D.indexOf(x.r)-D.indexOf(y.r));
+  const ln=[];seg.forEach(s=>{let l=0;while(ln[l]!=null&&ln[l]>=s.a)l++;ln[l]=s.b;s.l=l});
+  const cls=(ds,i)=>(ds.startsWith(pre)?"":" ot")+(i==0?" sun":i==6?" sat":"");
+  h+='<div class="icw"><div class="icbg">'+A.map((ds,i)=>'<div class="icc'+cls(ds,i)+(ds===CSEL?" sel":"")+'" data-d="'+ds+'"></div>').join("")+'</div><div class="icfg">';
+  h+=A.map((ds,i)=>'<div class="icnum'+cls(ds,i)+'" style="grid-column:'+(i+1)+';grid-row:1">'+(ds===TODAY?'<span class="tdy">'+(+ds.slice(8))+'</span>':(+ds.slice(8)))+'</div>').join("");
+  h+=seg.map(s=>{const c=cpal(s.r),on=s.r.s[0]<=CSEL&&s.r.s[1]>=CSEL;return '<div class="ci ibar'+(s.cl?" cl":"")+(s.cr?" cr":"")+(DONE.has(s.r.n)?" dn_":"")+(isWithdrawn(s.r)?" wdn":"")+(on?" on":"")+'" data-i="'+D.indexOf(s.r)+'" data-d="'+A[s.a]+'" style="grid-column:'+(s.a+1)+'/'+(s.b+2)+';grid-row:'+(s.l+2)+';--bg:'+c[0]+';--bd:'+c[1]+';--fg:'+c[2]+'">'+sx(s.r)+'<b>'+(DONE.has(s.r.n)?"✓":"")+s.r.n+'</b><small>'+cPrice(s.r)+'</small>'+withdrawalBadge(s.r)+'</div>'}).join("");
+  h+=A.map((ds,i)=>{const L=one[ds]||[];if(!L.length)return "";return '<div class="ich1" style="grid-column:'+(i+1)+';grid-row:'+(ln.length+2)+'">'+["lst","ref"].map(k=>{const l=L.filter(e=>e.k===k);return l.length?'<div class="tr '+k+'"><span class="tg">'+TG[k]+'</span><div class="ls">'+l.map(e=>'<span class="ci'+(DONE.has(e.r.n)?" dn_":"")+(e.e?" est":"")+'" data-i="'+D.indexOf(e.r)+'" data-d="'+ds+'">'+(DONE.has(e.r.n)?"✓":"")+e.r.n+'</span>').join("")+'</div></div>':""}).join("")+'</div>'}).join("");
+  h+='</div></div>'}
+ h+='</div><aside class="icp">'+calPanel(CSEL,list)+'</aside></div>';
  $("cal").innerHTML=h;$("cal").parentElement.style.display=M?"":"none"}
 function tipHtml(r){const md=s=>s?(+s.slice(5,7))+"/"+(+s.slice(8,10)):"-",kq=r.kq&&r.kq.length?r.kq:[[r.k[0],r.q]];
  return '<div class="tn">'+r.n+' '+badge(r)+'</div>'+(r.d?'<div class="td">'+r.d+'</div>':'')+'<div class="tl">청약 <b>'+md(r.s[0])+'~'+md(r.s[1])+'</b>'+withdrawalBadge(r)+' · 공모가 <b>'+r.p.toLocaleString("ko-KR")+'원</b>'+(r.pf?'':' <span>(희망 상단)</span>')+'</div>'+
@@ -284,6 +361,8 @@ function tipHtml(r){const md=s=>s?(+s.slice(5,7))+"/"+(+s.slice(8,10)):"-",kq=r.
  c.addEventListener("mouseover",e=>{const s=e.target.closest&&e.target.closest(".ci");if(!s){tip.style.display="none";return}const r=D[+s.dataset.i];if(!r)return;tip.innerHTML=tipHtml(r);tip.style.display="block"});
  c.addEventListener("mousemove",e=>{if(tip.style.display!=="block")return;let x=e.clientX+14,y=e.clientY+16;const w=tip.offsetWidth,hh=tip.offsetHeight;if(x+w>innerWidth-8)x=e.clientX-w-14;if(y+hh>innerHeight-8)y=e.clientY-hh-12;tip.style.left=x+"px";tip.style.top=y+"px"});
  c.addEventListener("mouseleave",()=>{tip.style.display="none"})})();
+(function(){const c=$("cal");c.addEventListener("click",e=>{if(e.target.closest("a,button"))return;const t=e.target.closest("[data-d]");if(!t)return;const d=t.dataset.d;if(!d.startsWith("2026-"))return;const m=+d.slice(5,7);CSEL=d;if(m!==(M||CM)){M=m;draw()}else cal()});
+ fetch("https://api.metalogos.site/schedule/external?startDate=2026-01-01&endDate=2027-12-31").then(r=>r.json()).then(j=>{(j&&j.data&&j.data.ipoStocks||[]).forEach(s=>{if(s.code&&s.offeringDownPrice&&s.offeringUpPrice)IPOB[s.code]=[s.offeringDownPrice,s.offeringUpPrice]});if(M)cal()}).catch(()=>{})})();
 const f=s=>s?s.slice(5).replace("-","/"):"-";
 function tbl(){const v=vis().filter(r=>!M||+r.s[0].slice(5,7)===M).map((r,j)=>[r,j]).sort((a,b)=>stRank(a[0].n)-stRank(b[0].n)||a[1]-b[1]).map(x=>x[0]);
  $("tt").innerHTML='<span class="feebtn'+(FOPEN?" on":"")+'" onclick="FOPEN=!FOPEN;draw()">⚙ 증권사별 청약 수수료</span>'+(M?M+"월":"연간 전체")+" 종목 ("+v.length+"건 · 참여 "+v.filter(r=>DONE.has(r.n)&&!REF.has(r.n)&&!ENDED.has(r.n)).length+"건 · 환불 완료 "+v.filter(r=>REF.has(r.n)&&!ENDED.has(r.n)).length+"건 · 종료 "+v.filter(r=>ENDED.has(r.n)).length+"건 · 비참여 "+v.filter(r=>SKIP.has(r.n)).length+"건)";
