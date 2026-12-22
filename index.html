@@ -182,7 +182,7 @@ html:not(.gzb-off) .wrap>h1,html:not(.gzb-off) .wrap>.sub,html:not(.gzb-off) #kp
 .gzb-more button{display:flex;align-items:center;gap:12px;text-align:left;background:#fff;border:0;border-radius:16px;box-shadow:0 1px 2px rgba(15,23,42,.06),0 0 0 1px var(--ln);padding:15px 18px;font:inherit;font-size:14.5px;font-weight:800;color:var(--ink);cursor:pointer}
 .gzb-more button small{display:block;font-weight:500;color:var(--mu);font-size:12.5px;margin-top:2px}.gzb-more button>span:last-child{margin-left:auto;color:#94a3b8;font-size:18px;transition:transform .15s}
 .gzb-more button.on{box-shadow:0 0 0 2px var(--ink)}.gzb-more button.on>span:last-child{transform:rotate(90deg)}
-.gzb-pane{display:none;margin-top:14px}.gzb-pane.on{display:block}
+.gzb-hide{display:none!important}
 .gzb-flash{animation:gzbf 2.2s ease}@keyframes gzbf{0%,40%{background:#fef3c7}100%{background:inherit}}
 .gzb-back{display:flex;justify-content:flex-end;margin:0 0 10px}
 @media(max-width:900px){.gzb-strip em{display:block;margin:2px 0 0;white-space:normal}.gzb-strip b{white-space:normal}.gzb-strip>div{padding:10px 12px}.gzb-strip{grid-template-columns:1fr 1fr}.gzb-strip>div:nth-child(3){border-left:0}.gzb-board,.gzb-more{grid-template-columns:1fr}}
@@ -440,10 +440,10 @@ if(ls(OFFK)==='1'){document.documentElement.classList.add('gzb-off');var bk=docu
 var box=document.createElement('section');box.id='gzb';box.setAttribute('aria-label','공모주 한눈에 보기');
 var panes=document.createElement('div');panes.className='gzb-panes';
 wrap.insertBefore(panes,wrap.firstChild);wrap.insertBefore(box,panes);
-function pane(id,nodes){var p=document.createElement('div');p.className='gzb-pane';p.dataset.p=id;nodes.forEach(function(n){if(n)p.appendChild(n)});panes.appendChild(p);return p}
+function item(inn,n){if(!n)return;n.classList.add('gzb-it');n.setAttribute('data-in',inn);panes.appendChild(n)}
 var cardOf=function(id){var e=$(id);return e&&e.closest('.card')};
 var statBox=$('bars')&&$('bars').closest('.row2')?$('bars').closest('.row2').parentNode:null;
-pane('cal',[cardOf('cal')]);pane('tbl',[$('holdings'),cardOf('tbl')]);pane('stat',[statBox]);
+item('tbl',$('holdings'));item('cal tbl',cardOf('cal'));item('tbl',cardOf('tbl'));item('stat',statBox);
 var OPEN={};try{OPEN=JSON.parse(ls(MOK)||'{}')||{}}catch(e){}
 var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
 var md=function(s){return s?(+s.slice(5,7))+'/'+(+s.slice(8,10)):'미정'};
@@ -483,14 +483,14 @@ function render(){
  var cur=ls(PK)||'';var B=[['cal','📅','달력으로 보기','청약·환불·상장 날짜를 월별 달력으로'],['tbl','🧾','종목표 · 내 참여 기록','참여·환불·이체·매도 체크'],['stat','📊','통계 · 매력지수 성과','월별 건수, 증권사, 점수대별 성과']];
  h+='<div class="gzb-more">'+B.map(function(b){return '<button type="button" data-a="'+b[0]+'" class="'+(cur===b[0]?'on':'')+'"><span style="font-size:20px">'+b[1]+'</span><span>'+b[2]+'<small>'+b[3]+'</small></span><span>›</span></button>'}).join('')+'</div>';
  box.innerHTML=h;
- [].forEach.call(panes.children,function(p){p.classList.toggle('on',p.dataset.p===cur)});
+ [].forEach.call(panes.querySelectorAll('.gzb-it'),function(p){var on=!!cur&&(' '+p.getAttribute('data-in')+' ').indexOf(' '+cur+' ')>=0;p.classList.toggle('gzb-hide',!on);p.style.marginTop=on?'14px':''});
 }
 function openPane(id,force){var cur=ls(PK)||'';ls(PK,(cur===id&&!force)?null:id);render()}
 box.addEventListener('click',function(e){var t=e.target.closest('[data-a],[data-m],.gzb-kc');if(!t)return;
  if(t.dataset.m){OPEN[t.dataset.m]=!OPEN[t.dataset.m];ls(MOK,JSON.stringify(OPEN));render();return}
  var a=t.dataset.a;if(a==='spac'){ls(SPK,ls(SPK)==='1'?null:'1');render();return}
  if(a==='old'){ls(OFFK,'1');location.reload();return}
- if(a){var p=t.classList.contains('ck');openPane(a,p);var pn=panes.querySelector('[data-p="'+a+'"]');if(pn&&pn.classList.contains('on'))pn.scrollIntoView({behavior:'smooth',block:'start'});return}
+ if(a){var p=t.classList.contains('ck');if(a==='tbl'&&!M)go(CM);openPane(a,p);var pn=panes.querySelector('.gzb-it:not(.gzb-hide)');if(pn)pn.scrollIntoView({behavior:'smooth',block:'start'});return}
  var r=D[+t.dataset.i];if(!r)return;ls(PK,'tbl');var m=r.s[0].slice(0,4)===TODAY.slice(0,4)?+r.s[0].slice(5,7):0;go(m);
  setTimeout(function(){var rows=[].slice.call(document.querySelectorAll('#tbl tr')),hit=rows.filter(function(tr){var x=tr.textContent;return x.indexOf(r.n)>=0&&(r.n.indexOf('(재추진)')>=0||x.indexOf(r.n+'(재추진)')<0)})[0];
   var tg=hit||$('tbl');tg.scrollIntoView({behavior:'smooth',block:'center'});if(hit){hit.classList.remove('gzb-flash');void hit.offsetWidth;hit.classList.add('gzb-flash')}},60)});
