@@ -434,6 +434,8 @@ draw();gmzPost("hello");
 var OFFK='gzb_off',PK='gzb_pane',SPK='gzb_spac',MOK='gzb_open';
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){return null}}
 var wrap=document.querySelector('.wrap');if(!wrap||typeof draw!=='function')return;
+window.addEventListener('storage',function(e){if(e.key==='gzb_admin_off')location.reload()});
+if(ls('gzb_admin_off')==='1'){document.documentElement.classList.add('gzb-off');return;}
 if(ls(OFFK)==='1'){document.documentElement.classList.add('gzb-off');var bk=document.createElement('div');bk.className='gzb-back';bk.innerHTML='<button class="gzb-chip" type="button">새 화면으로 보기</button>';bk.firstChild.onclick=function(){ls(OFFK,null);location.reload()};wrap.insertBefore(bk,wrap.firstChild);return;}
 var box=document.createElement('section');box.id='gzb';box.setAttribute('aria-label','공모주 한눈에 보기');
 var panes=document.createElement('div');panes.className='gzb-panes';
