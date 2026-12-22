@@ -182,10 +182,25 @@ html:not(.gzb-off) .wrap>h1,html:not(.gzb-off) .wrap>.sub,html:not(.gzb-off) #kp
 .gzb-more button{display:flex;align-items:center;gap:12px;text-align:left;background:#fff;border:0;border-radius:16px;box-shadow:0 1px 2px rgba(15,23,42,.06),0 0 0 1px var(--ln);padding:15px 18px;font:inherit;font-size:14.5px;font-weight:800;color:var(--ink);cursor:pointer}
 .gzb-more button small{display:block;font-weight:500;color:var(--mu);font-size:12.5px;margin-top:2px}.gzb-more button>span:last-child{margin-left:auto;color:#94a3b8;font-size:18px;transition:transform .15s}
 .gzb-more button.on{box-shadow:0 0 0 2px var(--ink)}.gzb-more button.on>span:last-child{transform:rotate(90deg)}
+.gzb-col.c{padding:10px}.gzb-col.c>h3{margin:1px 4px 8px}
+.gc{background:#fff;border-radius:11px;padding:9px 12px;margin-bottom:6px;box-shadow:0 1px 2px rgba(0,0,0,.05);cursor:pointer;transition:box-shadow .15s}.gc:hover{box-shadow:0 0 0 2px #cbd5e1}.gc.hl{box-shadow:0 0 0 2px #f59e0b}
+.gc .a{display:flex;align-items:center;gap:8px;min-width:0}.gc .a>b{font-size:14.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}.gc .a .gzb-my{margin-left:0;flex:none}.gc .a .t{margin-left:auto;flex:none;font-size:12px;color:#94a3b8;white-space:nowrap}
+.gc .b{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:12.5px;color:#64748b;white-space:nowrap;min-width:0}.gc .b em{font-style:normal;flex:none}.gc .b em.n{color:#b45309;font-weight:800}.gc .b i{color:#cbd5e1;font-style:normal}.gc .b>span{margin-left:auto;color:#475569;overflow:hidden;text-overflow:ellipsis;min-width:0}.gc .b>strong{color:#0f172a;font-weight:800;flex:none}.gc .b>i+strong,.gc .b>em+strong{margin-left:auto}
+.gzb-more.two{grid-template-columns:1fr 1fr}
+.gzy{background:#fff;border-radius:16px;box-shadow:0 0 0 1px #e8ecf2,0 1px 2px rgba(15,23,42,.06);padding:18px 20px;color:#0f172a}
+.gzy .hd{display:flex;align-items:center;gap:8px 10px;flex-wrap:wrap;margin-bottom:14px}.gzy .hd h2{font-size:18px;margin:0}.gzy .hd small{color:#64748b;font-size:13px}.gzy .hd .sp{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}.gzy .gzb-chip.on{background:#0f172a;border-color:#0f172a;color:#fff}
+.gzy .kp{display:grid;grid-template-columns:repeat(5,1fr);background:#f8fafc;border-radius:14px;margin-bottom:16px}.gzy .kp div{padding:12px 16px;border-left:1px solid #e8ecf2;min-width:0}.gzy .kp div:first-child{border:0}.gzy .kp small{display:block;color:#64748b;font-size:12.5px;margin-bottom:3px}.gzy .kp b{font-size:20px;white-space:nowrap}.gzy .kp b i{font-style:normal;font-size:14px;color:#64748b}.gzy .kp em{display:block;font-style:normal;font-size:12px;color:#64748b;margin-top:2px}
+.gzy h4{font-size:14px;margin:0 0 8px}.gzy h4 small{font-weight:500;color:#64748b;margin-left:6px;font-size:12.5px}
+.gzy .ch{overflow-x:auto;margin-bottom:16px}.gzy .ch svg{width:100%;min-width:640px;display:block}
+.gzy table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:0}.gzy th{background:#f8fafc;color:#64748b;font-size:12.5px;font-weight:700;padding:8px 10px;text-align:right;white-space:nowrap;border:0;position:static;cursor:pointer}.gzy th:hover{color:#0f172a}.gzy th.l,.gzy td.l{text-align:left}.gzy th.s{color:#0f172a}
+.gzy td{padding:7px 10px;border:0;border-top:1px solid #f1f4f8;text-align:right;white-space:nowrap;background:none}.gzy tbody tr{cursor:pointer}.gzy tbody tr:hover td{background:#f8fafc}.gzy td b{font-weight:800}.gzy td.q{color:#94a3b8}.gzy .no{color:#64748b;text-align:center;padding:26px 0;font-size:13.5px}
 .gzb-hide{display:none!important}
 .gzb-flash{animation:gzbf 2.2s ease}@keyframes gzbf{0%,40%{background:#fef3c7}100%{background:inherit}}
 .gzb-back{display:flex;justify-content:flex-end;margin:0 0 10px}
 @media(max-width:900px){.gzb-strip em{display:block;margin:2px 0 0;white-space:normal}.gzb-strip b{white-space:normal}.gzb-strip>div{padding:10px 12px}.gzb-strip{grid-template-columns:1fr 1fr}.gzb-strip>div:nth-child(3){border-left:0}.gzb-board,.gzb-more{grid-template-columns:1fr}}
+@media(max-width:700px){.gzb-more.two{grid-template-columns:1fr}.gzy{padding:14px 12px}.gzy .hd .sp{margin-left:0;width:100%}.gzy .kp{grid-template-columns:1fr 1fr}.gzy .kp div{padding:10px 12px;border-left:0}.gzy .kp div:nth-child(even){border-left:1px solid #e8ecf2}.gzy .kp div:last-child{grid-column:1/-1;border-left:0;border-top:1px solid #e8ecf2}
+.gzy table,.gzy tbody{display:block}.gzy thead{display:none}.gzy tbody tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px 8px;border-top:1px solid #e8ecf2;padding:10px 2px}.gzy td{display:block;border:0;padding:0;text-align:left;font-size:13px}.gzy td[data-t]:before{content:attr(data-t);display:block;font-size:11px;color:#94a3b8;font-weight:500}.gzy td.nm{grid-column:1/3;grid-row:1;font-size:14.5px;overflow:hidden;text-overflow:ellipsis}.gzy td.dt{grid-column:3;grid-row:1;text-align:right;color:#64748b}.gzy td.sq{display:none}.gzy td.nm .sc{display:inline-block!important}}
+@media(min-width:701px){.gzy td.nm .sc{display:none}}
 </style>
 </head><body><div class="wrap">
 <section id="holdings" aria-label="내 보유 및 참여 공모주"></section>
@@ -319,7 +334,7 @@ const badge=r=>r.sp?'<span class="sc sna">-</span>':'<span class="sc '+scCls(r.s
 function isWithdrawn(r){return r.wd&&r.wd.status==='withdrawn'}
 function ipoEsc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function withdrawalBadge(r){if(!isWithdrawn(r))return '';let u='';try{const x=new URL(r.wd.sourceUrl);if(x.protocol==='https:'&&x.hostname==='dart.fss.or.kr'&&x.pathname==='/dsaf001/main.do'&&/^\d{14}$/.test(x.searchParams.get('rcpNo')||'')&&!x.username&&!x.password)u=x.href}catch(e){}const title=ipoEsc('공모 철회 · '+(r.wd.announcedOn||'')+' 공시'+(u?' · 원문 확인':''));return u?'<a class="ipo-withdrawn" href="'+ipoEsc(u)+'" target="_blank" rel="noopener noreferrer" title="'+title+'" aria-label="'+ipoEsc(r.n+' 공모 철회 공시')+'">철회</a>':'<span class="ipo-withdrawn" title="'+title+'">철회</span>'}
-const pct=v=>v==null?"-":'<span class="'+(v>0?"up":v<0?"dn":"")+'">'+(v>0?"+":"")+v+'%</span>';
+const pctC=r=>r.c==null&&r.l===TODAY?'<span class="mu">집계 전</span>':pct(r.c);const pct=v=>v==null?"-":'<span class="'+(v>0?"up":v<0?"dn":"")+'">'+(v>0?"+":"")+v+'%</span>';
 function tier(){const L=D.filter(r=>!r.sp&&r.sc!=null&&r.o!=null);
  const T=[["80점 이상","믿고 청약",80,101,"s80"],["65~79점","해볼만한 투자",65,80,"s65"],["50~64점","신중하게",50,65,"s50"],["50점 미만","주의",0,50,"s0"]];
  $("tier").innerHTML=T.map(([a,b,lo,hi,c])=>{const g=L.filter(r=>r.sc>=lo&&r.sc<hi);const av=g.length?Math.round(g.reduce((s,r)=>s+r.o,0)/g.length):null;const win=g.length?Math.round(g.filter(r=>r.o>0).length/g.length*100):null;
@@ -382,10 +397,10 @@ function calPanel(ds,list){const S=$("fSub").checked?list.filter(r=>r.s[0]<=ds&&
   '<dt>최소 청약</dt><dd>'+kq.map(x=>x[0]+' <b>'+x[1]+'주</b> <span class="mu">· 증거금</span> <b>'+man(r.p*x[1]/2)+'</b>').join('<br>')+'</dd>'+
   '<dt>환불</dt><dd>'+(isWithdrawn(r)?'<span class="mu">공모 철회</span>':ckd(r.r)+(r.re?' <span class="mu">(추정)</span>':'')+(REF.has(r.n)?' <span class="dnk" style="color:#2563eb;font-weight:700">✓ 받음</span>':''))+'</dd>'+
   '<dt>상장</dt><dd>'+(isWithdrawn(r)?'<span class="mu">-</span>':r.l?ckd(r.l):'<span class="mu">미정</span>')+'</dd>'+
-  (lsd&&!isWithdrawn(r)&&(r.o!=null||r.c!=null)?'<dt>상장 성과</dt><dd>시초가 <span class="'+(r.o>=0?'up':'dn')+'">'+(r.o>0?'+':'')+r.o+'%</span> · 종가 <span class="'+(r.c>=0?'up':'dn')+'">'+(r.c>0?'+':'')+r.c+'%</span> <span class="mu">(공모가 대비)</span></dd>':'')+
+  (lsd&&!isWithdrawn(r)&&(r.o!=null||r.c!=null)?'<dt>상장 성과</dt><dd>시초가 '+pct(r.o)+' · 종가 '+pctC(r)+' <span class="mu">(공모가 대비)</span></dd>':'')+
   (r.d?'<dt>사업내용</dt><dd>'+r.d+'</dd>':'')+'</dl>'+x38Src(r)+
   '<div class="ipa"><button type="button" class="ipb in'+(DONE.has(r.n)&&!ENDED.has(r.n)?' on':'')+'" onclick="setSt('+i+',\'in\')">참여</button><button type="button" class="ipb no'+(SKIP.has(r.n)?' on':'')+'" onclick="setSt('+i+',\'no\')" title="달력에서 숨김">비참여</button>'+(r.cd?'<a target="_blank" rel="noopener" href="https://metalogos.ai/160ipo/stock/'+r.cd+'">160에서 보기 ›</a>':'')+'</div></div>'}).join("");
- if(Ls.length)h+='<div class="ipx"><h5><span class="tg lst">상장</span>'+Ls.length+'종목</h5>'+Ls.map(r=>{const lsd=r.l<=TODAY;return '<div class="rw"><b>'+(DONE.has(r.n)?'✓':'')+r.n+'</b>'+badge(r)+'<span class="mu">공모가 '+cwon(r.p)+'원</span>'+(lsd&&(r.o!=null||r.c!=null)?'<span class="mu">· 시초 <span class="'+(r.o>=0?'up':'dn')+'">'+(r.o>0?'+':'')+r.o+'%</span> · 종가 <span class="'+(r.c>=0?'up':'dn')+'">'+(r.c>0?'+':'')+r.c+'%</span></span>':'')+'</div>'}).join("")+'</div>';
+ if(Ls.length)h+='<div class="ipx"><h5><span class="tg lst">상장</span>'+Ls.length+'종목</h5>'+Ls.map(r=>{const lsd=r.l<=TODAY;return '<div class="rw"><b>'+(DONE.has(r.n)?'✓':'')+r.n+'</b>'+badge(r)+'<span class="mu">공모가 '+cwon(r.p)+'원</span>'+(lsd&&(r.o!=null||r.c!=null)?'<span class="mu">· 시초 '+pct(r.o)+' · 종가 '+pctC(r)+'</span>':'')+'</div>'}).join("")+'</div>';
  if(Rs.length)h+='<div class="ipx"><h5><span class="tg ref">환불</span>'+Rs.length+'종목</h5>'+Rs.map(r=>'<div class="rw"><b>'+(DONE.has(r.n)?'✓':'')+r.n+'</b>'+(r.re?'<span class="mu">(추정일)</span>':'')+(REF.has(r.n)?'<span class="ok">✓ 받음</span>':DONE.has(r.n)?'<span class="mu">환불 대기</span>':'')+'</div>').join("")+'</div>';
  return h}
 function cal(){const mo=M||CM,mm=P2(mo),pre="2026-"+mm;const list=vis().filter(r=>!SKIP.has(r.n));
@@ -434,16 +449,17 @@ draw();gmzPost("hello");
 var OFFK='gzb_off',PK='gzb_pane',SPK='gzb_spac',MOK='gzb_open';
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){return null}}
 var wrap=document.querySelector('.wrap');if(!wrap||typeof draw!=='function')return;
-window.addEventListener('storage',function(e){if(e.key==='gzb_admin_off')location.reload()});
+window.addEventListener('storage',function(e){if(e.key==='gzb_admin_off'||e.key==='gzb_admin_year'||e.key==='gzb_admin_card')location.reload()});
 if(ls('gzb_admin_off')==='1'){document.documentElement.classList.add('gzb-off');return;}
 if(ls(OFFK)==='1'){document.documentElement.classList.add('gzb-off');var bk=document.createElement('div');bk.className='gzb-back';bk.innerHTML='<button class="gzb-chip" type="button">새 화면으로 보기</button>';bk.firstChild.onclick=function(){ls(OFFK,null);location.reload()};wrap.insertBefore(bk,wrap.firstChild);return;}
+var YON=ls('gzb_admin_year')!=='0',SMALL=ls('gzb_admin_card')!=='big';if(ls(PK)==='cal')ls(PK,'tbl');
 var box=document.createElement('section');box.id='gzb';box.setAttribute('aria-label','공모주 한눈에 보기');
 var panes=document.createElement('div');panes.className='gzb-panes';
 wrap.insertBefore(panes,wrap.firstChild);wrap.insertBefore(box,panes);
 function item(inn,n){if(!n)return;n.classList.add('gzb-it');n.setAttribute('data-in',inn);panes.appendChild(n)}
 var cardOf=function(id){var e=$(id);return e&&e.closest('.card')};
 var statBox=$('bars')&&$('bars').closest('.row2')?$('bars').closest('.row2').parentNode:null;
-item('tbl',$('holdings'));item('cal tbl',cardOf('cal'));item('tbl',cardOf('tbl'));item('stat',statBox);
+item('tbl',$('holdings'));item('tbl',cardOf('cal'));item('tbl',cardOf('tbl'));var yb=null;if(YON){yb=document.createElement('section');yb.className='gzy';yb.setAttribute('aria-label','1년 공모주 결과');item('stat',yb)}item('stat',statBox);
 var OPEN={};try{OPEN=JSON.parse(ls(MOK)||'{}')||{}}catch(e){}
 var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
 var md=function(s){return s?(+s.slice(5,7))+'/'+(+s.slice(8,10)):'미정'};
@@ -456,6 +472,7 @@ var pct=function(x){return x==null?'-':'<b class="'+(x>=0?'gzb-up':'gzb-dn')+'">
 var mine=function(r){return DONE.has(r.n)&&!SKIP.has(r.n)?'<span class="gzb-my">참여</span>':''};
 function tl(r,st){var a=[['청약',md(r.s[0])],['환불',md(r.r)],['상장',r.l?md(r.l):'미정']];return '<div class="gzb-tl">'+a.map(function(s,i){return '<div class="'+(i<st?'d':i===st?'n':'')+'"><i></i><b>'+s[0]+'</b><small>'+s[1]+'</small></div>'}).join('')+'</div>'}
 function card(r,st,tag,foot,hl){return '<div class="gzb-kc'+(hl?' hl':'')+'" data-i="'+D.indexOf(r)+'" title="눌러서 종목표에서 보기">'+'<div class="gzb-kh">'+badge(r)+'<div class="gzb-kn"><b>'+esc(r.n)+'</b>'+mine(r)+'<small>'+esc(r.d||'')+'</small></div>'+(tag||'')+'</div>'+tl(r,st)+'<div class="gzb-kf">'+foot+'</div></div>'}
+function cc(r,n,tag,right,hl,mid){return '<div class="gc'+(hl?' hl':'')+'" data-i="'+D.indexOf(r)+'" title="'+esc((r.d?r.d+' · ':'')+'눌러서 종목표에서 보기')+'"><div class="a">'+badge(r)+'<b>'+esc(r.n)+'</b>'+mine(r)+'<span class="t">'+tag+'</span></div><div class="b">'+(mid||[['청약',md(r.s[0])],['환불',md(r.r)],['상장',md(r.l)]].map(function(x,j){return '<em'+(j===n?' class="n"':'')+'>'+x[0]+' '+x[1]+'</em>'}).join('<i>›</i>'))+(right||'')+'</div></div>'}
 function render(){
  var spac=ls(SPK)==='1',G=D.filter(function(r){return spac||!r.sp}),live=G.filter(function(r){return !isWithdrawn(r)});
  var by=function(k){return function(a,b){return String(k(a)).localeCompare(String(k(b)))}};
@@ -478,22 +495,66 @@ function render(){
  var cU=up.map(function(r,i){var on=r.s[0]<=TODAY;return card(r,0,on?'<span class="gzb-tb">청약 중</span>':'<span class="gzb-db">D-'+dn(r.s[0])+'</span>','<span>'+kqOf(r).map(function(b){return bs(b[0])}).join(' · ')+'</span><b>'+dep(r)+'</b>',i===0)});
  var cW=wait.map(function(r){var st=TODAY<=r.r?1:2;return card(r,st,r.l===TODAY?'<span class="gzb-tb">오늘 상장</span>':'<span class="gzb-db">'+(r.l?md(r.l)+' 상장':'상장일 미정')+'</span>','<span>'+(st===1?'환불 '+md(r.r):'공모가 '+fm(r.p)+'원')+'</span><b>'+(st===1?kqOf(r).map(function(b){return bs(b[0])}).join(' · '):kqOf(r).map(function(b){return bs(b[0])}).join(' · '))+'</b>',r.l===TODAY)});
  var cD=done.map(function(r){return card(r,3,'','<span>시초가 '+pct(r.o)+' · 종가 '+pct(r.c)+'</span><small>'+md(r.l)+' 상장</small>')});
- var col=function(t,c,arr,n,key,extra){var o=OPEN[key],s=o?arr:arr.slice(0,n);return '<div class="gzb-col"><h3><i style="background:'+c+'"></i>'+t+' <span>'+arr.length+'</span></h3>'+(arr.length?s.join(''):'<div class="gzb-empty">해당 종목이 없어요</div>')+(arr.length>n?'<button type="button" class="gzb-mo" data-m="'+key+'">'+(o?'접기':'+ '+(arr.length-n)+'종목 더 보기')+'</button>':'')+(extra||'')+'</div>'};
- h+='<div class="gzb-board">'+col('청약 예정','#6366f1',cU,4,'up')+col('상장 대기','#f59e0b',cW,4,'wait')+col('최근 한 달 상장','#16a34a',cD,3,'done',wd.length?'<div class="gzb-wd"><b>최근 철회 '+wd.length+'종목</b>'+wd.map(function(r){return esc(r.n)}).join(' · ')+'</div>':'')+'</div>';
- var cur=ls(PK)||'';var B=[['cal','📅','달력으로 보기','청약·환불·상장 날짜를 월별 달력으로'],['tbl','🧾','종목표 · 내 참여 기록','참여·환불·이체·매도 체크'],['stat','📊','통계 · 매력지수 성과','월별 건수, 증권사, 점수대별 성과']];
- h+='<div class="gzb-more">'+B.map(function(b){return '<button type="button" data-a="'+b[0]+'" class="'+(cur===b[0]?'on':'')+'"><span style="font-size:20px">'+b[1]+'</span><span>'+b[2]+'<small>'+b[3]+'</small></span><span>›</span></button>'}).join('')+'</div>';
+ if(SMALL){
+  cU=up.map(function(r,i){var on=r.s[0]<=TODAY;return cc(r,0,on?'<span class="gzb-tb">청약 중</span>':'<span class="gzb-db">D-'+dn(r.s[0])+'</span>','<span>'+kqOf(r).map(function(b){return bs(b[0])}).join('·')+'</span><strong>'+dep(r)+'</strong>',i===0)});
+  cW=wait.map(function(r){return cc(r,TODAY<=r.r?1:2,r.l===TODAY?'<span class="gzb-tb">오늘 상장</span>':'<span class="gzb-db">'+(r.l?md(r.l)+' 상장':'상장일 미정')+'</span>','<strong>'+fm(r.p)+'원</strong>',r.l===TODAY)});
+  cD=done.map(function(r){return cc(r,3,md(r.l)+' 상장','',false,'<em>시초가 '+pct(r.o)+'</em><i>·</i><em>종가 '+pct(r.c)+'</em>')});
+ }
+ var col=function(t,c,arr,n,key,extra){var o=OPEN[key],s=o?arr:arr.slice(0,n);return '<div class="gzb-col'+(SMALL?' c':'')+'"><h3><i style="background:'+c+'"></i>'+t+' <span>'+arr.length+'</span></h3>'+(arr.length?s.join(''):'<div class="gzb-empty">해당 종목이 없어요</div>')+(arr.length>n?'<button type="button" class="gzb-mo" data-m="'+key+'">'+(o?'접기':'+ '+(arr.length-n)+'종목 더 보기')+'</button>':'')+(extra||'')+'</div>'};
+ h+='<div class="gzb-board">'+col('청약 예정','#6366f1',cU,SMALL?5:4,'up')+col('상장 대기','#f59e0b',cW,SMALL?5:4,'wait')+col('최근 한 달 상장','#16a34a',cD,3,'done',wd.length?'<div class="gzb-wd"><b>최근 철회 '+wd.length+'종목</b>'+wd.map(function(r){return esc(r.n)}).join(' · ')+'</div>':'')+'</div>';
+ var cur=ls(PK)||'';var B=[['tbl','📅','달력으로 보기 · 참여 기록','월별 달력 · 종목표 · 참여·환불·이체·매도 체크'],YON?['stat','📊','통계 · 1년 결과','1년치 상장 결과 · 월별 건수, 증권사, 점수대별 성과']:['stat','📊','통계 · 매력지수 성과','월별 건수, 증권사, 점수대별 성과']];
+ h+='<div class="gzb-more two">'+B.map(function(b){return '<button type="button" data-a="'+b[0]+'" class="'+(cur===b[0]?'on':'')+'"><span style="font-size:20px">'+b[1]+'</span><span>'+b[2]+'<small>'+b[3]+'</small></span><span>›</span></button>'}).join('')+'</div>';
  box.innerHTML=h;
+ if(yb&&cur==='stat')year();
  [].forEach.call(panes.querySelectorAll('.gzb-it'),function(p){var on=!!cur&&(' '+p.getAttribute('data-in')+' ').indexOf(' '+cur+' ')>=0;p.classList.toggle('gzb-hide',!on);p.style.marginTop=on?'14px':''});
 }
 function openPane(id,force){var cur=ls(PK)||'';ls(PK,(cur===id&&!force)?null:id);render()}
-box.addEventListener('click',function(e){var t=e.target.closest('[data-a],[data-m],.gzb-kc');if(!t)return;
+box.addEventListener('click',function(e){var t=e.target.closest('[data-a],[data-m],.gzb-kc,.gc');if(!t)return;
  if(t.dataset.m){OPEN[t.dataset.m]=!OPEN[t.dataset.m];ls(MOK,JSON.stringify(OPEN));render();return}
  var a=t.dataset.a;if(a==='spac'){ls(SPK,ls(SPK)==='1'?null:'1');render();return}
  if(a==='old'){ls(OFFK,'1');location.reload();return}
  if(a){var p=t.classList.contains('ck');if(a==='tbl'&&!M)go(CM);openPane(a,p);var pn=panes.querySelector('.gzb-it:not(.gzb-hide)');if(pn)pn.scrollIntoView({behavior:'smooth',block:'start'});return}
- var r=D[+t.dataset.i];if(!r)return;ls(PK,'tbl');var m=r.s[0].slice(0,4)===TODAY.slice(0,4)?+r.s[0].slice(5,7):0;go(m);
+ jump(D[+t.dataset.i])});
+function jump(r){if(!r)return;ls(PK,'tbl');var m=r.s[0].slice(0,4)===TODAY.slice(0,4)?+r.s[0].slice(5,7):0;go(m);
  setTimeout(function(){var rows=[].slice.call(document.querySelectorAll('#tbl tr')),hit=rows.filter(function(tr){var x=tr.textContent;return x.indexOf(r.n)>=0&&(r.n.indexOf('(재추진)')>=0||x.indexOf(r.n+'(재추진)')<0)})[0];
-  var tg=hit||$('tbl');tg.scrollIntoView({behavior:'smooth',block:'center'});if(hit){hit.classList.remove('gzb-flash');void hit.offsetWidth;hit.classList.add('gzb-flash')}},60)});
+  var tg=hit||$('tbl');tg.scrollIntoView({behavior:'smooth',block:'center'});if(hit){hit.classList.remove('gzb-flash');void hit.offsetWidth;hit.classList.add('gzb-flash')}},60)}
+/* 1년 공모주 결과 (2026-12-22 사용자 선택 1안: 월별 그래프 + 종목별 표). 시초가 금액은 시세 연결로 확인한 값(OPN)만 표시 */
+var YS={y:'',me:0,all:0,k:'l',d:-1},yT=0,yQ=[],yQT=0;
+function askOpen(a){a.forEach(function(r){if(!OPN[r.n]&&!OPQ[r.n]&&yQ.indexOf(r)<0)yQ.push(r)});if(!yQT&&yQ.length)yQT=setInterval(function(){var r=yQ.shift();if(r)needOpen(r);if(!yQ.length){clearInterval(yQT);yQT=0}},250)}
+function avg(a,k){return a.length?Math.round(a.reduce(function(s,r){return s+r[k]},0)/a.length):null}
+function mid(a,k){var v=a.map(function(r){return r[k]}).sort(function(x,y){return x-y}),n=v.length;return n?(n%2?v[(n-1)/2]:Math.round((v[n/2-1]+v[n/2])/2)):null}
+function sg(v,u){return v==null?'-':(v>0?'+':'')+fm(v)+u}
+function cl(v){return v>0?'gzb-up':v<0?'gzb-dn':''}
+function year(){
+ var spac=ls(SPK)==='1',isMe=function(r){return DONE.has(r.n)&&!SKIP.has(r.n)},my=function(r){return isMe(r)?netOf(r):null};
+ var base=D.filter(function(r){return (spac||!r.sp)&&!isWithdrawn(r)&&r.l&&r.l<=TODAY&&r.o!=null});
+ var ys=base.map(function(r){return r.l.slice(0,4)}).filter(function(x,i,a){return a.indexOf(x)===i}).sort().reverse();if(YS.y&&ys.indexOf(YS.y)<0)YS.y='';
+ var ms=[],i,d;for(i=0;i<12;i++){if(YS.y)ms.push(YS.y+'-'+('0'+(i+1)).slice(-2));else{d=new Date(Date.UTC(+TODAY.slice(0,4),+TODAY.slice(5,7)-12+i,1));ms.push(d.toISOString().slice(0,7))}}
+ var Y=base.filter(function(r){return ms.indexOf(r.l.slice(0,7))>=0&&(!YS.me||isMe(r))}),C=Y.filter(function(r){return r.c!=null});
+ var wn=D.filter(function(r){return (spac||!r.sp)&&isWithdrawn(r)&&ms.indexOf(r.s[1].slice(0,7))>=0&&r.s[1]<=TODAY}).length;
+ var up=Y.filter(function(r){return r.o>0}).length,lo=C.filter(function(r){return r.c<0}).length,nt=Y.map(my).filter(function(x){return x!=null}),ns=nt.reduce(function(a,b){return a+b},0),ao=avg(Y,'o'),ac=avg(C,'c');
+ var ym=function(s){return s.slice(0,4)+'년 '+(+s.slice(5,7))+'월'};
+ var h='<div class="hd"><h2>1년 공모주 결과</h2><small>공모가 대비 상장일 수익률 · '+ym(ms[0])+'~'+ym(ms[11]>TODAY.slice(0,7)?TODAY.slice(0,7):ms[11])+' 상장</small><div class="sp"><button type="button" class="gzb-chip'+(YS.y?'':' on')+'" data-y="">최근 1년</button>'+ys.map(function(y){return '<button type="button" class="gzb-chip'+(YS.y===y?' on':'')+'" data-y="'+y+'">'+y+'년</button>'}).join('')+'<button type="button" class="gzb-chip'+(YS.me?' on':'')+'" data-yme="1">내 참여만</button><button type="button" class="gzb-chip'+(spac?' on':'')+'" data-ysp="1">스팩 포함</button></div></div>';
+ if(!Y.length){yb.innerHTML=h+'<div class="no">'+(YS.me?'이 기간에 참여하고 상장한 종목이 없어요':'이 기간에 상장한 종목이 없어요')+'</div>';return}
+ h+='<div class="kp"><div><small>상장한 종목</small><b>'+Y.length+'종목</b><em>'+(YS.me?'내가 참여한 종목':wn?'철회 '+wn+'종목은 뺌':'철회 없음')+'</em></div><div><small>시초가 평균</small><b class="'+cl(ao)+'">'+sg(ao,'%')+'</b><em>가운데 값 '+sg(mid(Y,'o'),'%')+'</em></div><div><small>상장일 종가 평균</small><b class="'+cl(ac)+'">'+sg(ac,'%')+'</b><em>가운데 값 '+sg(mid(C,'c'),'%')+'</em></div><div><small>시초가가 공모가보다 높음</small><b>'+up+'종목 <i>'+Math.round(up/Y.length*100)+'%</i></b><em>종가는 '+lo+'종목이 공모가 아래</em></div><div><small>내가 번 돈</small><b class="'+cl(ns)+'">'+sg(ns,'원')+'</b><em>판 종목 '+nt.length+'개</em></div></div>';
+ var W=1236,z=130,s=.36,H=190,w=(W-46)/12,g='';
+ [0,100,200,300].forEach(function(v){g+='<line x1="0" x2="'+W+'" y1="'+(z-v*s)+'" y2="'+(z-v*s)+'" stroke="'+(v?'#eef1f5':'#94a3b8')+'"/>'+(v?'<text x="2" y="'+(z-v*s-3)+'" font-size="11" fill="#94a3b8">+'+v+'%</text>':'')});
+ ms.forEach(function(m,i){var a=Y.filter(function(r){return r.l.slice(0,7)===m}),x=46+i*w+w/2;
+  [[avg(a,'o'),'#e0262d',-24,'#1f5fd6'],[avg(a.filter(function(r){return r.c!=null}),'c'),'#f8b4b7',2,'#a9c3f5']].forEach(function(q){var v=q[0];if(v==null)return;var neg=v<0,b=Math.max(2,Math.min(110,Math.abs(v)*s)),t=neg?z:z-b;g+='<rect x="'+(x+q[2])+'" y="'+t+'" width="22" height="'+b+'" rx="3" fill="'+(neg?q[3]:q[1])+'"/><text x="'+(x+q[2]+11)+'" y="'+(neg?z+b+12:t-4)+'" text-anchor="middle" font-size="11" font-weight="700" fill="'+(neg?'#1f5fd6':'#b91c1c')+'">'+v+'</text>'});
+  g+='<text x="'+x+'" y="'+(H-14)+'" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">'+(+m.slice(5))+'월</text><text x="'+x+'" y="'+H+'" text-anchor="middle" font-size="11" fill="#94a3b8">'+(a.length?a.length+'종목':m>TODAY.slice(0,7)?'':'상장 없음')+'</text>'});
+ h+='<h4>월별 평균 수익률 <small><span style="color:#e0262d">■</span> 시초가 <span style="color:#f8b4b7">■</span> 종가 · 공모가보다 낮으면 파란색</small></h4><div class="ch"><svg viewBox="0 -4 '+W+' '+(H+8)+'" role="img" aria-label="월별 평균 수익률 그래프">'+g+'</svg></div>';
+ var gap=function(r){return OPN[r.n]?OPN[r.n]-r.p:null},V={l:function(r){return r.l},n:function(r){return r.n},sc:function(r){return r.sc},p:function(r){return r.p},w:function(r){return OPN[r.n]||r.p*(1+r.o/100)},o:function(r){return r.o},c:function(r){return r.c},g:function(r){var x=gap(r);return x==null?r.p*r.o/100:x},m:my}[YS.k];
+ var S=Y.slice().sort(function(a,b){var x=V(a),y=V(b);if(x==null||y==null)return x==null&&y==null?b.l.localeCompare(a.l):x==null?1:-1;var c=typeof x==='string'?x.localeCompare(y,'ko'):x-y;return c*YS.d||b.l.localeCompare(a.l)}),T=YS.all?S:S.slice(0,12),many=ys.length>1&&!YS.y;
+ h+='<h4>종목별 결과 <small>제목 칸을 누르면 정렬 · 종목을 누르면 종목표로 이동</small></h4><table><thead><tr>'+[['l','상장일',1],['n','종목',1],['sc','매력지수'],['p','공모가'],['w','시초가'],['o','시초가 수익'],['c','종가 수익'],['g','1주당 차익 (시초가)'],['m','내 수익']].map(function(c){return '<th data-ys="'+c[0]+'" class="'+(c[2]?'l':'')+(YS.k===c[0]?' s':'')+'">'+c[1]+(YS.k===c[0]?(YS.d<0?' ▾':' ▴'):'')+'</th>'}).join('')+'</tr></thead><tbody>'+
+ T.map(function(r){var m=my(r),op=OPN[r.n],x=gap(r);return '<tr data-i="'+D.indexOf(r)+'"><td class="l dt">'+(many&&r.l.slice(0,4)!==TODAY.slice(0,4)?r.l.slice(2,4)+'/':'')+md(r.l)+'</td><td class="l nm">'+badge(r)+' <b>'+esc(r.n)+'</b>'+mine(r)+'</td><td class="sq">'+badge(r)+'</td><td data-t="공모가">'+fm(r.p)+'원</td><td data-t="시초가">'+(op?fm(op)+'원':'-')+'</td><td data-t="시초가 수익">'+pct(r.o)+'</td><td data-t="종가 수익">'+(r.c==null&&r.l===TODAY?'<span style="color:#94a3b8">집계 전</span>':pct(r.c))+'</td><td data-t="1주당 차익">'+sg(x,'원')+'</td><td data-t="내 수익">'+(m==null?'-':'<b class="'+cl(m)+'">'+sg(m,'원')+'</b>')+'</td></tr>'}).join('')+'</tbody></table>'+(S.length>12?'<button type="button" class="gzb-mo" data-yall="1" style="margin-top:6px">'+(YS.all?'접기':'+ '+(S.length-12)+'종목 더 보기')+'</button>':'');
+ var oc=yb.querySelector('.ch'),sx=oc?oc.scrollLeft:1e4;yb.innerHTML=h;yb.querySelector('.ch').scrollLeft=sx;askOpen(T);
+}
+if(yb)yb.addEventListener('click',function(e){var t=e.target.closest('[data-y],[data-yme],[data-ysp],[data-ys],[data-yall],tr[data-i]');if(!t)return;var q=t.dataset;
+ if(q.i!=null){jump(D[+q.i]);return}
+ if(q.ysp){ls(SPK,ls(SPK)==='1'?null:'1');render();return}
+ if(q.y!=null)YS.y=q.y;else if(q.yme)YS.me=YS.me?0:1;else if(q.yall)YS.all=YS.all?0:1;else if(q.ys){if(YS.k===q.ys)YS.d=-YS.d;else{YS.k=q.ys;YS.d=q.ys==='n'?1:-1}}
+ year()});
+var _tbl=tbl;tbl=function(){_tbl.apply(this,arguments);if(yb&&ls(PK)==='stat'&&!yT)yT=setTimeout(function(){yT=0;try{year()}catch(e){console.error('gzy',e)}},400)};
 if(!ls(PK)&&D.some(function(r){return DONE.has(r.n)&&!SKIP.has(r.n)&&!ENDED.has(r.n)}))ls(PK,'tbl');
 var _draw=draw;draw=function(){_draw.apply(this,arguments);try{render()}catch(e){console.error('gzb',e)}};
 try{render()}catch(e){console.error('gzb',e)}
