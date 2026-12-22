@@ -146,7 +146,48 @@ html.gmz-embedded,html.gmz-embedded body{overflow-y:hidden}
 </style><style id="ipo-withdrawal-style">
 .ipo-withdrawn{display:inline-block;margin-left:5px;padding:1px 6px;border:1px solid #fecaca;border-radius:5px;background:#fef2f2;color:#b91c1c!important;font-size:11px;font-weight:800;line-height:1.6;text-decoration:none!important;white-space:nowrap;vertical-align:middle}
 a.ipo-withdrawn:hover,a.ipo-withdrawn:focus-visible{background:#fee2e2;outline:2px solid #b91c1c;outline-offset:1px}.ci .ipo-withdrawn{margin-left:3px;padding:0 3px;font-size:10px}.nxt .ipo-withdrawn{display:block;width:max-content;margin:3px 0 0}
-</style></head><body><div class="wrap">
+</style><style id="gzb-css">
+html:not(.gzb-off) .wrap>h1,html:not(.gzb-off) .wrap>.sub,html:not(.gzb-off) #kpi,html:not(.gzb-off) #nxbox{display:none!important}
+#gzb{--ink:#0f172a;--mu:#64748b;--ln:#e8ecf2;margin-bottom:14px;color:var(--ink)}
+.gzb-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 2px 12px;font-size:13px;color:var(--mu)}
+.gzb-top b{color:var(--ink);font-size:17px;margin-right:2px}.gzb-top .sp{margin-left:auto;display:flex;gap:6px;align-items:center}
+.gzb-chip{border:1px solid #dbe2ea;background:#fff;border-radius:999px;padding:5px 11px;font-size:12.5px;font-weight:700;color:#334155;cursor:pointer;font-family:inherit}
+.gzb-chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.gzb-strip{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-radius:16px;box-shadow:0 1px 2px rgba(15,23,42,.06),0 0 0 1px var(--ln);padding:6px;margin-bottom:14px}
+.gzb-strip>div{padding:11px 16px;border-left:1px solid #eef1f5;min-width:0}.gzb-strip>div:first-child{border-left:0}
+.gzb-strip small{display:block;color:var(--mu);font-size:12.5px;margin-bottom:3px}.gzb-strip b{font-size:19px;white-space:nowrap}.gzb-strip em{font-style:normal;font-size:12.5px;color:var(--mu);margin-left:6px;white-space:nowrap}
+.gzb-strip .ck{cursor:pointer}.gzb-strip .ck:hover{background:#f8fafc;border-radius:12px}
+.gzb-up{color:#e0262d}.gzb-dn{color:#1f5fd6}
+.gzb-board{display:grid;grid-template-columns:1.12fr 1fr 1fr;gap:14px;align-items:start}
+.gzb-board>*,.gzb-more>*{min-width:0}.gzb-col{background:#e9edf3;border-radius:18px;padding:12px}.gzb-col>h3{display:flex;align-items:center;gap:8px;font-size:15px;margin:2px 4px 10px}
+.gzb-col>h3 span{background:#fff;border-radius:999px;font-size:12px;padding:1px 9px;color:#475569}.gzb-col>h3 i{width:9px;height:9px;border-radius:50%}
+.gzb-empty{color:var(--mu);font-size:13px;text-align:center;padding:18px 0}
+.gzb-kc{background:#fff;border-radius:14px;padding:12px 14px;margin-bottom:9px;box-shadow:0 1px 2px rgba(0,0,0,.05);cursor:pointer;transition:box-shadow .15s}
+.gzb-kc:hover{box-shadow:0 0 0 2px #cbd5e1}.gzb-kc.hl{box-shadow:0 0 0 2px #f59e0b}
+.gzb-kh{display:flex;gap:10px;align-items:flex-start}.gzb-kh .sc{flex:none}.gzb-kn{flex:1;min-width:0}
+.gzb-kn b{font-size:15px}.gzb-kn small{display:block;color:var(--mu);font-size:12px;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gzb-my{font-size:11px;font-weight:800;color:#15803d;background:#dcfce7;border-radius:6px;padding:1px 6px;margin-left:5px;vertical-align:2px}
+.gzb-db{font-size:12px;font-weight:900;color:#4338ca;background:#eef2ff;border-radius:7px;padding:2px 8px;white-space:nowrap}
+.gzb-tb{font-size:12px;font-weight:900;color:#fff;background:var(--ink);border-radius:7px;padding:2px 8px;white-space:nowrap}
+.gzb-tl{display:grid;grid-template-columns:repeat(3,1fr);margin:11px 2px 9px;position:relative}
+.gzb-tl:before{content:"";position:absolute;left:16.6%;right:16.6%;top:5px;height:2px;background:#e2e8f0}
+.gzb-tl>div{text-align:center;position:relative;font-size:12px}.gzb-tl i{display:block;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid #cbd5e1;margin:0 auto 4px}
+.gzb-tl b{display:block;color:#94a3b8;font-size:11.5px}.gzb-tl small{color:#94a3b8;font-size:11.5px}
+.gzb-tl .d i{background:#94a3b8;border-color:#94a3b8}.gzb-tl .n i{background:#f59e0b;border-color:#f59e0b;box-shadow:0 0 0 4px #fef3c7}.gzb-tl .n b,.gzb-tl .n small{color:var(--ink);font-weight:800}
+.gzb-kf{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px dashed var(--ln);padding-top:8px;font-size:13px;color:#475569}
+.gzb-kf b{color:var(--ink);white-space:nowrap}.gzb-kf small{color:#94a3b8;white-space:nowrap}
+.gzb-mo{display:block;width:100%;border:0;background:transparent;color:var(--mu);text-align:center;font-size:13px;font-weight:700;padding:6px;cursor:pointer;font-family:inherit}
+.gzb-wd{background:#fef2f2;border-radius:14px;padding:11px 14px;font-size:12.5px;color:#64748b}.gzb-wd b{display:block;font-size:13px;color:#b91c1c;margin-bottom:3px}
+.gzb-more{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.gzb-more button{display:flex;align-items:center;gap:12px;text-align:left;background:#fff;border:0;border-radius:16px;box-shadow:0 1px 2px rgba(15,23,42,.06),0 0 0 1px var(--ln);padding:15px 18px;font:inherit;font-size:14.5px;font-weight:800;color:var(--ink);cursor:pointer}
+.gzb-more button small{display:block;font-weight:500;color:var(--mu);font-size:12.5px;margin-top:2px}.gzb-more button>span:last-child{margin-left:auto;color:#94a3b8;font-size:18px;transition:transform .15s}
+.gzb-more button.on{box-shadow:0 0 0 2px var(--ink)}.gzb-more button.on>span:last-child{transform:rotate(90deg)}
+.gzb-pane{display:none;margin-top:14px}.gzb-pane.on{display:block}
+.gzb-flash{animation:gzbf 2.2s ease}@keyframes gzbf{0%,40%{background:#fef3c7}100%{background:inherit}}
+.gzb-back{display:flex;justify-content:flex-end;margin:0 0 10px}
+@media(max-width:900px){.gzb-strip em{display:block;margin:2px 0 0;white-space:normal}.gzb-strip b{white-space:normal}.gzb-strip>div{padding:10px 12px}.gzb-strip{grid-template-columns:1fr 1fr}.gzb-strip>div:nth-child(3){border-left:0}.gzb-board,.gzb-more{grid-template-columns:1fr}}
+</style>
+</head><body><div class="wrap">
 <section id="holdings" aria-label="내 보유 및 참여 공모주"></section>
 <h1>2026 공모주 대시보드</h1><div class="sub">1월~12월 청약 · 환불 · 상장 일정 (코스닥/유가) · 데이터 기준일 2026-12-22</div>
 <div class="kpis" id="kpi"></div>
@@ -388,6 +429,73 @@ function draw(){kpi();charts();tier();tabs();cal();tbl();holdings()}
 function go(m){M=m;draw()}function setB(k){BK=BK===k?"전체":k;draw()}
 ["fSub","fRef","fLst","fSpac","fSc"].forEach(i=>$(i).onchange=draw);$("fBrk").onchange=e=>{BK=e.target.value;draw()};
 draw();gmzPost("hello");
+</script><script id="gzb-js">
+(function(){
+var OFFK='gzb_off',PK='gzb_pane',SPK='gzb_spac',MOK='gzb_open';
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){return null}}
+var wrap=document.querySelector('.wrap');if(!wrap||typeof draw!=='function')return;
+if(ls(OFFK)==='1'){document.documentElement.classList.add('gzb-off');var bk=document.createElement('div');bk.className='gzb-back';bk.innerHTML='<button class="gzb-chip" type="button">새 화면으로 보기</button>';bk.firstChild.onclick=function(){ls(OFFK,null);location.reload()};wrap.insertBefore(bk,wrap.firstChild);return;}
+var box=document.createElement('section');box.id='gzb';box.setAttribute('aria-label','공모주 한눈에 보기');
+var panes=document.createElement('div');panes.className='gzb-panes';
+wrap.insertBefore(panes,wrap.firstChild);wrap.insertBefore(box,panes);
+function pane(id,nodes){var p=document.createElement('div');p.className='gzb-pane';p.dataset.p=id;nodes.forEach(function(n){if(n)p.appendChild(n)});panes.appendChild(p);return p}
+var cardOf=function(id){var e=$(id);return e&&e.closest('.card')};
+var statBox=$('bars')&&$('bars').closest('.row2')?$('bars').closest('.row2').parentNode:null;
+pane('cal',[cardOf('cal')]);pane('tbl',[$('holdings'),cardOf('tbl')]);pane('stat',[statBox]);
+var OPEN={};try{OPEN=JSON.parse(ls(MOK)||'{}')||{}}catch(e){}
+var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var md=function(s){return s?(+s.slice(5,7))+'/'+(+s.slice(8,10)):'미정'};
+var dn=function(s){return Math.round((Date.parse(s+'T00:00:00Z')-Date.parse(TODAY+'T00:00:00Z'))/864e5)};
+var add=function(s,n){var d=new Date(s+'T00:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
+var bs=function(b){return String(b).replace(/투자증권|증권/,'')};
+var kqOf=function(r){return r.kq&&r.kq.length?r.kq:[[r.k[0],r.q]]};
+var dep=function(r){var v=kqOf(r).map(function(b){return r.p*b[1]/2}).filter(function(x,i,a){return a.indexOf(x)===i}).sort(function(a,b){return a-b});return v.length>1?man(v[0])+'~':man(v[0])};
+var pct=function(x){return x==null?'-':'<b class="'+(x>=0?'gzb-up':'gzb-dn')+'">'+(x>0?'+':'')+x+'%</b>'};
+var mine=function(r){return DONE.has(r.n)&&!SKIP.has(r.n)?'<span class="gzb-my">참여</span>':''};
+function tl(r,st){var a=[['청약',md(r.s[0])],['환불',md(r.r)],['상장',r.l?md(r.l):'미정']];return '<div class="gzb-tl">'+a.map(function(s,i){return '<div class="'+(i<st?'d':i===st?'n':'')+'"><i></i><b>'+s[0]+'</b><small>'+s[1]+'</small></div>'}).join('')+'</div>'}
+function card(r,st,tag,foot,hl){return '<div class="gzb-kc'+(hl?' hl':'')+'" data-i="'+D.indexOf(r)+'" title="눌러서 종목표에서 보기">'+'<div class="gzb-kh">'+badge(r)+'<div class="gzb-kn"><b>'+esc(r.n)+'</b>'+mine(r)+'<small>'+esc(r.d||'')+'</small></div>'+(tag||'')+'</div>'+tl(r,st)+'<div class="gzb-kf">'+foot+'</div></div>'}
+function render(){
+ var spac=ls(SPK)==='1',G=D.filter(function(r){return spac||!r.sp}),live=G.filter(function(r){return !isWithdrawn(r)});
+ var by=function(k){return function(a,b){return String(k(a)).localeCompare(String(k(b)))}};
+ var up=live.filter(function(r){return r.s[1]>=TODAY}).sort(by(function(r){return r.s[0]}));
+ var wait=live.filter(function(r){return r.s[1]<TODAY&&(r.l?r.l>=TODAY:r.s[1]>=add(TODAY,-45))}).sort(by(function(r){return (r.l||'9')+r.s[0]}));
+ var doneAll=live.filter(function(r){return r.l&&r.l<TODAY}).sort(function(a,b){return b.l.localeCompare(a.l)}),done=doneAll.filter(function(r){return r.l>=add(TODAY,-30)});if(done.length<3)done=doneAll.slice(0,3);
+ var wd=G.filter(function(r){return isWithdrawn(r)&&r.s[1]>=add(TODAY,-31)});
+ var nu=D.filter(function(r){return !r.sp&&!isWithdrawn(r)&&r.s[1]>=TODAY}).sort(by(function(r){return r.s[0]}))[0];
+ var wdN=new Date(TODAY+'T00:00:00Z').getUTCDay(),mon=add(TODAY,-((wdN+6)%7)),sun=add(mon,6);
+ var wk=D.filter(function(r){return !r.sp&&!isWithdrawn(r)&&r.l&&r.l>=mon&&r.l<=sun}).sort(by(function(r){return r.l}));
+ var nextL=D.filter(function(r){return !r.sp&&!isWithdrawn(r)&&r.l&&r.l>sun}).sort(by(function(r){return r.l}))[0];
+ var act=D.filter(function(r){return DONE.has(r.n)&&!SKIP.has(r.n)&&!ENDED.has(r.n)}),left=0,miss=0;act.forEach(function(r){var f=fundsOf(r);left+=f.total;if(f.missing.length)miss++});
+ var nets=D.filter(function(r){return DONE.has(r.n)&&!SKIP.has(r.n)}).map(netOf).filter(function(x){return x!=null}),earn=nets.reduce(function(a,b){return a+b},0);
+ var dt=(document.querySelector('.wrap>.sub')||{}).textContent||'',dm=dt.match(/기준일 (\d{4})-(\d{2})-(\d{2})/);
+ var h='<div class="gzb-top"><b>공모주 한눈에</b>'+(dm?'데이터 기준 '+(+dm[2])+'/'+(+dm[3])+' · ':'')+'하루 3번 자동 갱신<div class="sp"><button type="button" class="gzb-chip'+(spac?' on':'')+'" data-a="spac">스팩 포함</button><button type="button" class="gzb-chip" data-a="old">예전 화면</button></div></div>';
+ h+='<div class="gzb-strip"><div><small>다음 청약</small>'+(nu?'<b>'+esc(nu.n.replace('(재추진)',''))+'</b><em>'+md(nu.s[0])+' · '+(nu.s[0]<=TODAY?'청약 중':'D-'+dn(nu.s[0]))+'</em>':'<b>-</b><em>예정 없음</em>')+'</div>'+
+  '<div><small>이번 주 상장</small>'+(wk.length?'<b>'+wk.length+'종목</b><em>'+wk.map(function(r){return md(r.l)}).filter(function(x,i,a){return a.indexOf(x)===i}).join(' · ')+'</em>':'<b>없음</b><em>'+(nextL?'다음 '+md(nextL.l)+' '+esc(nextL.n):'')+'</em>')+'</div>'+
+  '<div class="ck" data-a="tbl" title="내 참여 기록 열기"><small>내 공모주에 남은 돈</small><b>'+fm(left)+'원</b><em>진행 중 '+act.length+(miss?' · 확인 필요 '+miss:'')+'</em></div>'+
+  '<div class="ck" data-a="tbl" title="내 참여 기록 열기"><small>'+TODAY.slice(0,4)+' 누적 번 돈</small><b class="'+(earn>0?'gzb-up':earn<0?'gzb-dn':'')+'">'+(earn>0?'+':'')+fm(earn)+'원</b><em>'+nets.length+'종목</em></div></div>';
+ var cU=up.map(function(r,i){var on=r.s[0]<=TODAY;return card(r,0,on?'<span class="gzb-tb">청약 중</span>':'<span class="gzb-db">D-'+dn(r.s[0])+'</span>','<span>'+kqOf(r).map(function(b){return bs(b[0])}).join(' · ')+'</span><b>'+dep(r)+'</b>',i===0)});
+ var cW=wait.map(function(r){var st=TODAY<=r.r?1:2;return card(r,st,r.l===TODAY?'<span class="gzb-tb">오늘 상장</span>':'<span class="gzb-db">'+(r.l?md(r.l)+' 상장':'상장일 미정')+'</span>','<span>'+(st===1?'환불 '+md(r.r):'공모가 '+fm(r.p)+'원')+'</span><b>'+(st===1?kqOf(r).map(function(b){return bs(b[0])}).join(' · '):kqOf(r).map(function(b){return bs(b[0])}).join(' · '))+'</b>',r.l===TODAY)});
+ var cD=done.map(function(r){return card(r,3,'','<span>시초가 '+pct(r.o)+' · 종가 '+pct(r.c)+'</span><small>'+md(r.l)+' 상장</small>')});
+ var col=function(t,c,arr,n,key,extra){var o=OPEN[key],s=o?arr:arr.slice(0,n);return '<div class="gzb-col"><h3><i style="background:'+c+'"></i>'+t+' <span>'+arr.length+'</span></h3>'+(arr.length?s.join(''):'<div class="gzb-empty">해당 종목이 없어요</div>')+(arr.length>n?'<button type="button" class="gzb-mo" data-m="'+key+'">'+(o?'접기':'+ '+(arr.length-n)+'종목 더 보기')+'</button>':'')+(extra||'')+'</div>'};
+ h+='<div class="gzb-board">'+col('청약 예정','#6366f1',cU,4,'up')+col('상장 대기','#f59e0b',cW,4,'wait')+col('최근 한 달 상장','#16a34a',cD,3,'done',wd.length?'<div class="gzb-wd"><b>최근 철회 '+wd.length+'종목</b>'+wd.map(function(r){return esc(r.n)}).join(' · ')+'</div>':'')+'</div>';
+ var cur=ls(PK)||'';var B=[['cal','📅','달력으로 보기','청약·환불·상장 날짜를 월별 달력으로'],['tbl','🧾','종목표 · 내 참여 기록','참여·환불·이체·매도 체크'],['stat','📊','통계 · 매력지수 성과','월별 건수, 증권사, 점수대별 성과']];
+ h+='<div class="gzb-more">'+B.map(function(b){return '<button type="button" data-a="'+b[0]+'" class="'+(cur===b[0]?'on':'')+'"><span style="font-size:20px">'+b[1]+'</span><span>'+b[2]+'<small>'+b[3]+'</small></span><span>›</span></button>'}).join('')+'</div>';
+ box.innerHTML=h;
+ [].forEach.call(panes.children,function(p){p.classList.toggle('on',p.dataset.p===cur)});
+}
+function openPane(id,force){var cur=ls(PK)||'';ls(PK,(cur===id&&!force)?null:id);render()}
+box.addEventListener('click',function(e){var t=e.target.closest('[data-a],[data-m],.gzb-kc');if(!t)return;
+ if(t.dataset.m){OPEN[t.dataset.m]=!OPEN[t.dataset.m];ls(MOK,JSON.stringify(OPEN));render();return}
+ var a=t.dataset.a;if(a==='spac'){ls(SPK,ls(SPK)==='1'?null:'1');render();return}
+ if(a==='old'){ls(OFFK,'1');location.reload();return}
+ if(a){var p=t.classList.contains('ck');openPane(a,p);var pn=panes.querySelector('[data-p="'+a+'"]');if(pn&&pn.classList.contains('on'))pn.scrollIntoView({behavior:'smooth',block:'start'});return}
+ var r=D[+t.dataset.i];if(!r)return;ls(PK,'tbl');var m=r.s[0].slice(0,4)===TODAY.slice(0,4)?+r.s[0].slice(5,7):0;go(m);
+ setTimeout(function(){var rows=[].slice.call(document.querySelectorAll('#tbl tr')),hit=rows.filter(function(tr){var x=tr.textContent;return x.indexOf(r.n)>=0&&(r.n.indexOf('(재추진)')>=0||x.indexOf(r.n+'(재추진)')<0)})[0];
+  var tg=hit||$('tbl');tg.scrollIntoView({behavior:'smooth',block:'center'});if(hit){hit.classList.remove('gzb-flash');void hit.offsetWidth;hit.classList.add('gzb-flash')}},60)});
+if(!ls(PK)&&D.some(function(r){return DONE.has(r.n)&&!SKIP.has(r.n)&&!ENDED.has(r.n)}))ls(PK,'tbl');
+var _draw=draw;draw=function(){_draw.apply(this,arguments);try{render()}catch(e){console.error('gzb',e)}};
+try{render()}catch(e){console.error('gzb',e)}
+})();
 </script><script id="gmz-content-height">
 (function(){
   if(window.parent===window)return;
